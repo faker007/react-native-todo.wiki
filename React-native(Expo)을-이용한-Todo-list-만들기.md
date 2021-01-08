@@ -2,8 +2,6 @@ React-native(Expo)을 이용한 Todo-list 만들기 😎
 
 에너캠프 사전 과제입니다.
 
-## **Introduction**
-
 ## **과제**
 
 ### **Introduction**
